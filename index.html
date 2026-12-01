@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viagem pela Cultura Afro-Brasileira</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Fontes do Google: Inter (ui/títulos) e Lora (leitura editorial) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Lora', 'Georgia', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#faf6f0] text-[#2b211a] font-serif antialiased leading-relaxed selection:bg-[#d9822b]/30">
+
+  <!-- Barra de progresso de leitura no topo -->
+  <div class="fixed top-0 left-0 w-full h-1.5 bg-[#e6dcd1] z-50">
+    <div id="reading-progress" class="h-full bg-gradient-to-r from-[#c84b31] via-[#d9822b] to-[#2d5a27] w-0 transition-all duration-150"></div>
+  </div>
+
+  <!-- Faixa decorativa geométrica inspirada em tecidos africanos -->
+  <div class="h-3 w-full" style="background: repeating-linear-gradient(90deg, #c84b31 0px, #c84b31 20px, #d9822b 20px, #d9822b 40px, #2d5a27 40px, #2d5a27 60px, #2b211a 60px, #2b211a 80px);"></div>
+
+  <!-- Cabeçalho do Artigo -->
+  <header class="bg-gradient-to-br from-[#2b211a] to-[#4a3525] text-[#faf6f0] py-16 sm:py-20 px-6 text-center border-b-4 border-[#d9822b]">
+    <div class="max-w-3xl mx-auto">
+      <span class="inline-block font-sans text-xs sm:text-sm font-bold uppercase tracking-widest text-[#f3c68f] bg-white/10 px-4 py-1.5 rounded-full mb-4">
+        História & Identidade
+      </span>
+      <h1 class="font-sans text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight mb-4">
+        🌍 VIAGEM PELA CULTURA AFRO-BRASILEIRA
+      </h1>
+      <p class="font-sans text-lg sm:text-2xl font-normal text-[#f3c68f]">
+        Heranças que fazem parte do Brasil
+      </p>
+    </div>
+  </header>
+
+  <!-- Conteúdo Principal -->
+  <main class="max-w-3xl mx-auto -mt-8 mb-16 px-4 sm:px-6 relative z-10">
+    <article class="bg-white p-6 sm:p-12 rounded-2xl shadow-xl border border-[#e6dcd1]">
+      
+      <!-- Introdução em Destaque -->
+      <div class="bg-[#fdf8f2] border-l-4 border-[#c84b31] p-6 rounded-r-xl mb-10">
+        <p class="font-sans font-bold text-lg sm:text-xl text-[#c84b31] mb-3">
+          Bem-vindos a essa viagem pela história e cultura dos povos africanos!
+        </p>
+        <p class="text-base sm:text-lg mb-4 text-[#2b211a]">
+          A cultura afro-brasileira é resultado da contribuição de diversos povos africanos que, apesar da escravização e das dificuldades enfrentadas ao longo da história, preservaram seus conhecimentos, tradições, costumes e identidades.
+        </p>
+        <p class="text-base sm:text-lg text-[#2b211a]">
+          Essa influência está presente na música, na dança, na culinária, na religiosidade, na literatura e nas artes brasileiras.
+        </p>
+      </div>
+
+      <!-- Menu rápido de navegação entre seções -->
+      <nav aria-label="Índice do artigo" class="mb-10 p-4 bg-[#faf6f0] rounded-xl border border-[#e6dcd1]">
+        <p class="font-sans text-xs font-bold uppercase tracking-wider text-[#5c4d42] mb-3">Navegue pelos temas:</p>
+        <div class="flex flex-wrap gap-2 font-sans text-sm font-semibold">
+          <a href="#musica" class="px-3 py-1.5 rounded-lg bg-white border border-[#e6dcd1] hover:border-[#d9822b] hover:text-[#c84b31] transition">🥁 Música</a>
+          <a href="#danca" class="px-3 py-1.5 rounded-lg bg-white border border-[#e6dcd1] hover:border-[#d9822b] hover:text-[#c84b31] transition">💃 Dança</a>
+          <a href="#culinaria" class="px-3 py-1.5 rounded-lg bg-white border border-[#e6dcd1] hover:border-[#d9822b] hover:text-[#c84b31] transition">🍲 Culinária</a>
+          <a href="#religiosidade" class="px-3 py-1.5 rounded-lg bg-white border border-[#e6dcd1] hover:border-[#d9822b] hover:text-[#c84b31] transition">🙏 Religiosidade</a>
+          <a href="#literatura" class="px-3 py-1.5 rounded-lg bg-white border border-[#e6dcd1] hover:border-[#d9822b] hover:text-[#c84b31] transition">📚 Literatura</a>
+          <a href="#arte" class="px-3 py-1.5 rounded-lg bg-white border border-[#e6dcd1] hover:border-[#d9822b] hover:text-[#c84b31] transition">🎨 Arte</a>
+          <a href="#resistencia" class="px-3 py-1.5 rounded-lg bg-white border border-[#e6dcd1] hover:border-[#d9822b] hover:text-[#c84b31] transition">✊🏿 Resistência</a>
+        </div>
+      </nav>
+
+      <!-- Seção 1: Música -->
+      <section id="musica" class="pt-8 mt-8 border-t border-[#e6dcd1] scroll-mt-6">
+        <h2 class="font-sans text-2xl font-extrabold text-[#2b211a] mb-4 flex items-center gap-2">
+          <span>🥁</span> 1. MÚSICA
+        </h2>
+        <p class="text-base sm:text-lg mb-4">
+          A música de origem africana teve grande influência na formação da música brasileira.
+        </p>
+        <span class="block font-sans font-semibold text-xs uppercase tracking-wider text-[#5c4d42] mb-3">
+          Alguns exemplos são:
+        </span>
+        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5 font-sans font-semibold text-base">
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Samba</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Maracatu</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Jongo</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Afoxé</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Congada</li>
+        </ul>
+        <p class="text-base sm:text-lg">
+          Os tambores e outros instrumentos de percussão são importantes em diversas tradições musicais africanas e afro-brasileiras.
+        </p>
+      </section>
+
+      <!-- Seção 2: Dança -->
+      <section id="danca" class="pt-8 mt-10 border-t border-[#e6dcd1] scroll-mt-6">
+        <h2 class="font-sans text-2xl font-extrabold text-[#2b211a] mb-4 flex items-center gap-2">
+          <span>💃</span> 2. DANÇA
+        </h2>
+        <p class="text-base sm:text-lg mb-4">
+          As danças afro-brasileiras representam histórias, celebrações, identidade e resistência cultural.
+        </p>
+        <span class="block font-sans font-semibold text-xs uppercase tracking-wider text-[#5c4d42] mb-3">
+          Alguns exemplos:
+        </span>
+        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5 font-sans font-semibold text-base">
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Capoeira</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Samba de roda</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Maracatu</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Jongo</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b] sm:col-span-2">Danças tradicionais de diferentes povos africanos</li>
+        </ul>
+        <p class="text-base sm:text-lg">
+          A capoeira, por exemplo, reúne movimentos corporais, música, luta e expressão cultural.
+        </p>
+      </section>
+
+      <!-- Seção 3: Culinária -->
+      <section id="culinaria" class="pt-8 mt-10 border-t border-[#e6dcd1] scroll-mt-6">
+        <h2 class="font-sans text-2xl font-extrabold text-[#2b211a] mb-4 flex items-center gap-2">
+          <span>🍲</span> 3. CULINÁRIA
+        </h2>
+        <p class="text-base sm:text-lg mb-4">
+          A culinária brasileira recebeu importantes influências dos povos africanos.
+        </p>
+        <span class="block font-sans font-semibold text-xs uppercase tracking-wider text-[#5c4d42] mb-3">
+          Entre os alimentos e pratos conhecidos estão:
+        </span>
+        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5 font-sans font-semibold text-base">
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Acarajé</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Vatapá</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Caruru</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Abará</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Mungunzá</li>
+        </ul>
+        <p class="text-base sm:text-lg">
+          Essas tradições fazem parte da história gastronômica brasileira, especialmente na Bahia.
+        </p>
+      </section>
+
+      <!-- Seção 4: Religiosidade -->
+      <section id="religiosidade" class="pt-8 mt-10 border-t border-[#e6dcd1] scroll-mt-6">
+        <h2 class="font-sans text-2xl font-extrabold text-[#2b211a] mb-4 flex items-center gap-2">
+          <span>🙏</span> 4. RELIGIOSIDADE
+        </h2>
+        <p class="text-base sm:text-lg mb-4">
+          As tradições religiosas africanas contribuíram para a diversidade religiosa brasileira.
+        </p>
+        <span class="block font-sans font-semibold text-xs uppercase tracking-wider text-[#5c4d42] mb-3">
+          Entre as religiões afro-brasileiras estão:
+        </span>
+        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5 font-sans font-semibold text-base">
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Candomblé</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Umbanda</li>
+        </ul>
+        <p class="text-base sm:text-lg">
+          Essas religiões possuem crenças, celebrações, músicas e tradições próprias. São importantes expressões de identidade e preservação cultural e devem ser respeitadas.
+        </p>
+      </section>
+
+      <!-- Seção 5: Literatura -->
+      <section id="literatura" class="pt-8 mt-10 border-t border-[#e6dcd1] scroll-mt-6">
+        <h2 class="font-sans text-2xl font-extrabold text-[#2b211a] mb-4 flex items-center gap-2">
+          <span>📚</span> 5. LITERATURA
+        </h2>
+        <p class="text-base sm:text-lg mb-4">
+          A literatura afro-brasileira valoriza a história, a identidade, a ancestralidade e as experiências da população negra.
+        </p>
+        <span class="block font-sans font-semibold text-xs uppercase tracking-wider text-[#5c4d42] mb-3">
+          Alguns escritores importantes:
+        </span>
+        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5 font-sans font-semibold text-base">
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Machado de Assis</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Carolina Maria de Jesus</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Conceição Evaristo</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Lima Barreto</li>
+        </ul>
+        <p class="text-base sm:text-lg">
+          Suas obras contribuem para a valorização da cultura e para a reflexão sobre a sociedade brasileira.
+        </p>
+      </section>
+
+      <!-- Seção 6: Arte -->
+      <section id="arte" class="pt-8 mt-10 border-t border-[#e6dcd1] scroll-mt-6">
+        <h2 class="font-sans text-2xl font-extrabold text-[#2b211a] mb-4 flex items-center gap-2">
+          <span>🎨</span> 6. ARTE
+        </h2>
+        <p class="text-base sm:text-lg mb-4">
+          A arte africana e afro-brasileira apresenta uma grande diversidade de estilos e manifestações.
+        </p>
+        <span class="block font-sans font-semibold text-xs uppercase tracking-wider text-[#5c4d42] mb-3">
+          Podemos encontrar:
+        </span>
+        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5 font-sans font-semibold text-base">
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Máscaras tradicionais</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Esculturas</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Pinturas</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Tecidos estampados</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Artesanato</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Adornos e trabalhos manuais</li>
+        </ul>
+        <p class="text-base sm:text-lg">
+          Cada povo possui suas próprias tradições artísticas, que expressam sua história, seus conhecimentos e sua identidade.
+        </p>
+      </section>
+
+      <!-- Seção 7: Resistência Cultural -->
+      <section id="resistencia" class="pt-8 mt-10 border-t border-[#e6dcd1] scroll-mt-6">
+        <h2 class="font-sans text-2xl font-extrabold text-[#2b211a] mb-4 flex items-center gap-2">
+          <span>✊🏿</span> 7. RESISTÊNCIA CULTURAL
+        </h2>
+        <p class="text-base sm:text-lg mb-4">
+          Mesmo diante da escravidão, do preconceito e da discriminação, os povos africanos e seus descendentes lutaram para preservar suas culturas e conquistar liberdade e direitos.
+        </p>
+        <span class="block font-sans font-semibold text-xs uppercase tracking-wider text-[#5c4d42] mb-3">
+          Alguns exemplos de resistência:
+        </span>
+        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5 font-sans font-semibold text-base">
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Formação dos quilombos</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Preservação das religiões e tradições</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Capoeira</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Movimentos negros</li>
+          <li class="bg-[#faf6f0] px-4 py-3 rounded-xl border-l-4 border-[#d9822b]">Luta contra o racismo</li>
+        </ul>
+        <p class="text-base sm:text-lg">
+          A resistência cultural continua presente na sociedade e é fundamental para a valorização da população negra.
+        </p>
+      </section>
+
+      <!-- Conclusão -->
+      <section id="conclusao" class="mt-12 bg-gradient-to-br from-[#2d5a27] to-[#1e3f1a] text-white p-7 sm:p-10 rounded-2xl shadow-lg">
+        <h2 class="font-sans text-2xl font-extrabold text-white mb-4 flex items-center gap-2">
+          <span>🇧🇷</span> CONCLUSÃO
+        </h2>
+        <p class="text-base sm:text-lg text-[#e8f3e6] mb-4">
+          A cultura afro-brasileira faz parte da identidade do Brasil. Suas contribuições estão presentes no nosso cotidiano, na nossa história e nas nossas tradições.
+        </p>
+        <p class="text-base sm:text-lg text-[#e8f3e6] mb-6">
+          Conhecer essa cultura é reconhecer a importância dos povos africanos, valorizar suas histórias e respeitar a diversidade.
+        </p>
+        <div class="pt-5 border-t border-white/20 text-center">
+          <p class="font-sans font-bold text-lg sm:text-xl text-[#ffd166]">
+            Respeito, ancestralidade, diversidade e valorização: a cultura afro-brasileira faz parte de quem somos!
+          </p>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <footer class="text-center pb-12 px-4 font-sans text-sm text-[#5c4d42]">
+    Artigo educativo sobre a Cultura Afro-Brasileira
+  </footer>
+
+  <!-- Script para atualizar a barra de progresso de leitura -->
+  <script>
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const scrollPercent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      document.getElementById('reading-progress').style.width = scrollPercent + '%';
+    });
+  </script>
+</body>
+</html>
